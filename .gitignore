@@ -1,0 +1,30 @@
+# Backend - Java/Maven
+backend/demo/target/
+backend/demo/.mvn/
+backend/demo/*.iml
+backend/demo/.idea/
+*.class
+*.jar
+*.war
+*.log
+
+# Frontend - Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.local
